@@ -1,0 +1,1 @@
+Readme for the new sensor, temperatures are a little off, and the humidity seems high, pressure could be right

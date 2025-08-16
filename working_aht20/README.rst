@@ -1,0 +1,1 @@
+# got the aht20 working by itself, seems pretty accurate
